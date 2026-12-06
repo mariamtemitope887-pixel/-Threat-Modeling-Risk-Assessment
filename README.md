@@ -1,7 +1,7 @@
 # Student Login Portal | Threat Modeling & Risk Assessment
 
 **Halisans Technologies  
-**Analyst:** [Your Name] · 
+**Analyst:** AJAYI MARIAM TEMITOPE
 **Status:** Production security audit
 
 ## Executive summary
