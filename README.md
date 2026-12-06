@@ -35,7 +35,7 @@ This repository documents a security assessment of a proposed **Student Login Po
 | Threats | Identified threats using STRIDE | Threat Dragon report in `threat-model/` |
 | Risk | Scored each threat and recorded justification | [`risk-assessment/`](https://github.com/mariamtemitope887-pixel/-Threat-Modeling-Risk-Assessment/blob/main/Threat%20Risk%20Register.pdf) |
 | Controls | Mapped mitigations to applicable controls | [`control-mapping/`](https://github.com/mariamtemitope887-pixel/-Threat-Modeling-Risk-Assessment/blob/main/Control%20Mapping%20Matrix2.pdf) |
-| Treatment | Assigned proposed actions, owners, and verification criteria | [`risk-treatment/`](risk-treatment/) |
+| Treatment | Assigned proposed actions, owners, and verification criteria | [`risk-treatment/`](https://github.com/mariamtemitope887-pixel/-Threat-Modeling-Risk-Assessment/blob/main/Risk%20Treatment%20Plan1.pdf) |
 
 ## Findings summary — complete after assessment
 
