@@ -1,6 +1,6 @@
 # Student Login Portal | Threat Modeling & Risk Assessment
 
-**Santech Institute Of Technology 
+**Santech Institute Of Technology    
 **Analyst:** AJAYI MARIAM TEMITOPE   
 **Status:** Production security audit
 
