@@ -1,7 +1,6 @@
-This repository contains the DFD, Risk Register, Control Mapping and Risk Treatment Plan of Santech Institute Of Technology SaaS Product
 # Student Login Portal | Threat Modeling & Risk Assessment
 
-**Halisans Technologies  
+**Santech Institute Of Technology 
 **Analyst:** AJAYI MARIAM TEMITOPE   
 **Status:** Production security audit
 
