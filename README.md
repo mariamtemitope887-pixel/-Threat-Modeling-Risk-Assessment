@@ -31,7 +31,7 @@ This repository documents a security assessment of a proposed **Student Login Po
 
 | Stage | What I did | Evidence |
 |---|---|---|
-| Model | Created DFD and labeled data flows / boundaries | [`threat-model/`](threat-model/) |
+| Model | Created DFD and labeled data flows / boundaries | [`threat-model/`](https://github.com/mariamtemitope887-pixel/-Threat-Modeling-Risk-Assessment/blob/main/Santech%20Student%20Portal%20Threat%20Model%20Report2.pdf) |
 | Threats | Identified threats using STRIDE | Threat Dragon report in `threat-model/` |
 | Risk | Scored each threat and recorded justification | [`risk-assessment/`](risk-assessment/) |
 | Controls | Mapped mitigations to applicable controls | [`control-mapping/`](control-mapping/) |
